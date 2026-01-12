@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156681871472",
+    "project_id": "batbat-5eec1",
+    "storage_bucket": "batbat-5eec1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156681871472:android:247fc717d689daa62a54b5",
+        "android_client_info": {
+          "package_name": "com.example.bat_bat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBnh_zkKADOBSMfhtUL7MRIAGwNfXNHZs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
